@@ -1,0 +1,14 @@
+audit/fit_fine_phys20_all.json: Bayes factor with all fitted histories 9.441e-05 (ln B -9.27)
+  share of posterior weight with episode peak <0.01    : 0.987
+  share of posterior weight with episode peak 0.01-0.5 : 0.000
+  share of posterior weight with episode peak 0.5-0.99 : 0.009
+  share of posterior weight with episode peak >=0.99   : 0.004
+  keeping only peak < 0.01: Bayes factor 9.320e-05 (ln B -9.28)
+    marginal of l1: 8: 0.156, 9: 0.097, 10: 0.190, 11: 0.144, 12: 0.149, 13: 0.136, 14: 0.128
+    marginal of alpha: 0.6: 0.129, 0.65: 0.142, 0.7: 0.310, 0.75: 0.212, 0.8: 0.207
+  keeping only peak < 0.5: Bayes factor 9.320e-05 (ln B -9.28)
+    marginal of l1: 8: 0.156, 9: 0.097, 10: 0.190, 11: 0.144, 12: 0.149, 13: 0.136, 14: 0.128
+    marginal of alpha: 0.6: 0.129, 0.65: 0.142, 0.7: 0.310, 0.75: 0.212, 0.8: 0.207
+  keeping only peak < 0.99: Bayes factor 9.407e-05 (ln B -9.27)
+    marginal of l1: 8: 0.155, 9: 0.096, 10: 0.188, 11: 0.143, 12: 0.149, 13: 0.138, 14: 0.130
+    marginal of alpha: 0.6: 0.133, 0.65: 0.145, 0.7: 0.307, 0.75: 0.210, 0.8: 0.205

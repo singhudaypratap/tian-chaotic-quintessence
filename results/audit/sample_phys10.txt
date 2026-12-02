@@ -1,0 +1,2 @@
+background ln B = -9.75 from 48945 fitted histories; 120 draws, 108 unique histories to refit with CLASS
+draw shares by episode peak: 0.01-0.99 0.65, <0.01 0.31, >=0.99 0.04

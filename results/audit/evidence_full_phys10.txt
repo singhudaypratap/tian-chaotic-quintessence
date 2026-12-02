@@ -1,0 +1,6 @@
+draws used 120 of 120 (missing CLASS fits: 0)
+  peak 0.01-0.99:  78 draws, delta (full - distance prior) median +3.8, min -3.7, max +252.6
+  peak <0.01    :  37 draws, delta (full - distance prior) median +1.7, min -4.5, max +7.5
+  peak >=0.99   :   5 draws, delta (full - distance prior) median +2.6, min +2.4, max +52.6
+mean exp(-delta/2) = 6.271e-01 (68% bootstrap 5.04e-01-7.47e-01)
+background ln B = -9.75; full-spectrum ln B = -10.21 (68%: -10.43 to -10.04)

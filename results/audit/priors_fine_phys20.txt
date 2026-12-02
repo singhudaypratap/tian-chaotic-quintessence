@@ -1,0 +1,3 @@
+equal grid points                 : ln B all -9.27, clean only -9.28
+continuous uniform (trapezoid)    : ln B all -9.22, clean only -9.23
+log-uniform (trapezoid in ln)     : ln B all -9.23, clean only -9.25
